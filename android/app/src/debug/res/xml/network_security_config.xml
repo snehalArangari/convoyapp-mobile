@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- DEBUG ONLY: allow plain http/ws to a backend on this machine or LAN
+     (emulator -> host is 10.0.2.2; a phone uses the PC's LAN IP). -->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true" />
+</network-security-config>
